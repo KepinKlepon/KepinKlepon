@@ -1,15 +1,3 @@
-# Hi, I'm Kevin Herlangga 👋
-
-### Informatics Engineering Graduate | Data Analyst, Data Visualization & Business Intelligence | Exploring Data Science & Machine Learning
-
-I am an Informatics Engineering graduate from **Universitas Komputer Indonesia (UNIKOM)** with a strong interest in Data Analytics, Data Visualization, and Business Intelligence.
-
-I enjoy exploring data, identifying meaningful patterns, and transforming raw information into valuable insights that support data-driven decision-making.
-
-My interests also extend to Data Science, particularly Machine Learning and Predictive Analytics.
-
----
-
 ## 👨‍💻 About Me
 
 - 🎓 Informatics Engineering Graduate from UNIKOM.
@@ -129,14 +117,6 @@ My interests also extend to Data Science, particularly Machine Learning and Pred
 - KarirNex — Data Analyst Bootcamp
 - Hacktiv8 x IBM SkillsBuild — AI Agent for Data Analysis
 - IBM / Hacktiv8 x IBM SkillsBuild — Data Classification and Summarization Using IBM Granite
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KepinKlepon&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KepinKlepon&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
