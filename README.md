@@ -77,12 +77,66 @@ My interests also extend to Data Science, particularly Machine Learning and Pred
 
 ---
 
+## 🚀 Projects
+
+### 📊 Data Analytics & Business Intelligence
+
+**1. Indibiz Order Analytics Dashboard**
+- Developed during internship at PT Telkom Indonesia.
+- Interactive dashboard for transaction monitoring and order performance analysis.
+- Tools: Google Looker Studio.
+
+**2. BNSP Data Analyst Project**
+- Data preprocessing and transformation using Power Query.
+- Data analysis and visualization using Microsoft Excel.
+- Tools: Microsoft Excel, Power Query.
+
+**3. FMCG Sales Analytics Dashboard**
+- Analyzed approximately 20,000 FMCG transaction records.
+- Performed data cleaning and preprocessing.
+- Developed sales analytics visualizations and dashboard.
+- Tools: Microsoft Excel, Power BI.
+- Program: KarirNex Data Analyst Bootcamp.
+
+### 🤖 Data Science & Machine Learning
+
+**3. Bitcoin Price Prediction Using Attention-Based LSTM**
+- Undergraduate thesis research on Bitcoin price prediction.
+- Combined historical cryptocurrency prices with numerical news sentiment scores.
+- Tools: Python, TensorFlow, LSTM, Attention Mechanism.
+
+### 🧠 Artificial Intelligence & Data Applications
+
+**4. AI Sales Intelligence Agent**
+- AI-powered sales data analysis using the Sample Superstore dataset.
+- Built using Langflow and Gemini API.
+
+**5. Customer Feedback Sentiment Analyzer**
+- AI agent for customer feedback sentiment analysis.
+- Built using Langflow and Gemini API.
+
+**6. NutriGuardBot**
+- Nutrition-related chatbot application.
+
+**7. Streamlit Chatbot**
+- Interactive chatbot application built with Streamlit.
+
+---
+
 ## 📜 Certifications
 
 - BNSP — Data Analyst Competency
 - KarirNex — Data Analyst Bootcamp
 - Hacktiv8 x IBM SkillsBuild — AI Agent for Data Analysis
 - IBM / Hacktiv8 x IBM SkillsBuild — Data Classification and Summarization Using IBM Granite
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KepinKlepon&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KepinKlepon&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
