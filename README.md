@@ -1,6 +1,6 @@
 # Hi, I'm Kevin Herlangga 👋
 
-### Informatics Engineering Graduate | Data Analyst | Data Visualization | Business Intelligence
+### Informatics Engineering Graduate | Data Analyst, Data Visualization & Business Intelligence | Exploring Data Science & Machine Learning
 
 I am an Informatics Engineering graduate from **Universitas Komputer Indonesia (UNIKOM)** with a strong interest in Data Analytics, Data Visualization, and Business Intelligence.
 
